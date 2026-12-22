@@ -1,35 +1,35 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img alt="Aryan Singh. Backend systems and LLM inference." src="assets/header-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img alt="Aryan Singh. AI training, engines and low-level performance." src="assets/header-light.svg" width="100%"></picture>
 
-I'm a software engineer in India. I build real-time backends where a duplicated event or a lost update costs money, and I work on running large language models on ordinary hardware.
+I train, modify and optimize AI models, mostly on consumer hardware. I like the layers below the API: training loops, inference engines, kernels and memory. I build in **Rust, Go, C++ and Python**.
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-monthly-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/aryan0078?frequency=recurring) [![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-one--time-b7791f?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://github.com/sponsors/aryan0078?frequency=one-time)
 
-## Problems I work on
+## What I work on
 
-| Area | What I've built |
+| Area | In practice |
 |---|---|
-| **Transactions** | Settlement for a 39-tenant platform, with idempotent commands, optimistic-locked wallet reservations, an append-only ledger and a transactional outbox |
-| **Real-time data** | A WebSocket gateway tested with 100 clients across 496 rooms, at a p95 lag of 66 ms or less and no messages leaking between rooms |
-| **Payments** | Five gateway integrations with signed webhooks and exactly-once ledger credits, backed by 600+ tests |
-| **Data pipelines** | Go services processing 50,000+ blockchain transactions a day across 15+ currencies |
-| **LLM inference** | Mixture-of-experts placement across GPU and RAM on a 10 GB card, taking one setup from about 10 to 37 tokens per second |
-| **LLM applications** | Retrieval, natural language to SQL, and multi-agent systems with replayable decisions |
+| **Custom training** | LoRA fine-tuning for a 35B mixture-of-experts model, from building the training set to testing the adapter against the original |
+| **Model modification** | Merging adapters into model files, converting between engine formats and comparing quantizations |
+| **Engine optimization** | CPU dot-product kernels, expert routing and GPU/RAM placement. One setup went from about 10 to 37 tokens per second on a 10 GB card |
+| **Hardware tuning** | CUDA, ROCm, Vulkan and AVX-VNNI, with model memory split across VRAM, RAM and disk |
+| **Rust and Go systems** | A cross-platform camera system in Rust, and Go pipelines handling 50,000+ transactions a day |
+
+I also build real-time, multi-tenant backends with append-only ledgers and exactly-once payments.
 
 ## Projects
 
-- **[Qwen4 Coding Lab](https://github.com/aryan0078/qwen4-coding-lab)** is an open effort to make a 35B model better at coding on consumer GPUs, with public benchmarks. [See the results](https://aryan0078.github.io/qwen4-coding-lab/) or [pick a task](https://aryan0078.github.io/qwen4-coding-lab/#work).
-- **[Camlane](https://camlane.live/)** is a home camera system that keeps video on your own devices, with no cloud or account. It has apps for desktop and mobile. [Downloads](https://github.com/aryan0078/camlane-releases)
-- **StoryKit tools** let coding agents find and use free design blocks, through an [MCP server](https://github.com/aryan0078/storykit-mcp) or an [agent skill](https://github.com/aryan0078/storykit-skill).
+- **[Qwen4 Coding Lab](https://github.com/aryan0078/qwen4-coding-lab)**: open research on making a 35B model better at coding on consumer GPUs. [Results](https://aryan0078.github.io/qwen4-coding-lab/) · [Try it in Colab](https://colab.research.google.com/github/aryan0078/qwen4-coding-lab/blob/main/notebooks/qwen4_lab.ipynb)
+- **[Camlane](https://camlane.live/)**: a home camera system with a Rust core that keeps video on your own devices
+- **StoryKit for AI agents**: an [MCP server](https://github.com/aryan0078/storykit-mcp) and [agent skill](https://github.com/aryan0078/storykit-skill) for finding design blocks
 
 ## Open source
 
-- **llama.cpp**: open pull requests for [faster quantized dot products with AVX-VNNI](https://github.com/ggml-org/llama.cpp/pull/28212) and [a tool that traces expert routing](https://github.com/ggml-org/llama.cpp/pull/28544)
-- **AnyPS5**: merged [a linker fix for debug module dependencies](https://github.com/boykopovar/AnyPS5/pull/3854)
-- **Spacebar**: merged [channel](https://github.com/spacebarchat/server/pull/86) and [typing and pinned message](https://github.com/spacebarchat/server/pull/87) APIs
+- **llama.cpp** (open pull requests): [AVX-VNNI kernels for quantized dot products](https://github.com/ggml-org/llama.cpp/pull/28212) and [a tool that traces expert routing](https://github.com/ggml-org/llama.cpp/pull/28544)
+- **Merged elsewhere**: [a linker fix in AnyPS5](https://github.com/boykopovar/AnyPS5/pull/3854), plus [channel](https://github.com/spacebarchat/server/pull/86) and [message pin](https://github.com/spacebarchat/server/pull/87) APIs in Spacebar
 
 ## Tools
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img alt="Java, Spring, Go, TypeScript, Node.js, Python, C++, Rust, React, PostgreSQL, MongoDB, Redis, RabbitMQ, Docker, AWS and Linux" src="assets/tools-light.svg" width="420"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img alt="Python, Rust, Go, C++, C, PyTorch, Linux, Docker, TypeScript, Java, Spring, Node.js, React, PostgreSQL, Redis and RabbitMQ" src="assets/tools-light.svg" width="420"></picture>
 
 ## Activity
 
