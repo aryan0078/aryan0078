@@ -4,6 +4,16 @@ I train, modify and optimize AI models, mostly on consumer hardware. I like the 
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-monthly-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/aryan0078?frequency=recurring) [![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-one--time-b7791f?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://github.com/sponsors/aryan0078?frequency=one-time)
 
+## Open for custom AI work
+
+I'm available for paid projects:
+
+- **Custom LLMs and AI:** adapting an open model to your task, data and hardware
+- **Custom training:** building the dataset, fine-tuning with LoRA and testing against the original model
+- **Faster, smaller models:** quantization, inference engine changes, and GPU or CPU tuning
+
+**[Start a project](https://github.com/aryan0078/aryan0078/issues/new?title=Project%20inquiry)** with your goal, hardware and timeline. Issues are public, so leave out anything confidential.
+
 ## What I work on
 
 | Area | In practice |
